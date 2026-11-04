@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dagonutri.web.app/sitemap.xml
+Sitemap: https://nutrijoaopapili-237d5.web.app/sitemap.xml

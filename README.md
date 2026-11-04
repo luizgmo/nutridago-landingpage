@@ -20,9 +20,9 @@ Não foram mantidos números de pacientes, depoimento com perda de peso, escasse
 
 ## SEO e publicação
 
-A URL configurada é https://dagonutri.web.app/, endereço público ativo confirmado no projeto Firebase `dagonutri`. Se houver domínio próprio preferencial, atualizar canonical, Open Graph, JSON-LD, robots.txt e sitemap.xml juntos. Os dados estruturados descrevem a pessoa; não inventam endereço ou avaliações.
+A URL configurada é https://nutrijoaopapili-237d5.web.app/, novo endereço no Firebase Hosting do projeto `dagonutri`. O nome exato `nutrijoaopapili.web.app` está reservado por outro projeto Firebase, então o Firebase sugeriu a alternativa `nutrijoaopapili-237d5.web.app`. Se houver domínio próprio preferencial, atualizar canonical, Open Graph, JSON-LD, robots.txt e sitemap.xml juntos. Os dados estruturados descrevem a pessoa; não inventam endereço ou avaliações.
 
-O workflow existente publica no Firebase quando há push em `main`. O trabalho local não dispara publicação. Após publicar, conferir o status HTTP da página inicial e de uma URL inexistente, compartilhamento e envio do sitemap no Google Search Console. Search Console exige acesso à propriedade.
+O workflow publica no Firebase quando há push em `main`: o endereço novo recebe o site, e `dagonutri.web.app` redireciona permanentemente para ele. Após publicar, conferir o status HTTP da página inicial e de uma URL inexistente, compartilhamento e envio do sitemap no Google Search Console. Search Console exige acesso à propriedade.
 
 Fontes Manrope e Newsreader hospedadas localmente, com licenças em `fonts/`. A foto original permanece em `images/profile.jpg`; as versões WebP são usadas na página.
 

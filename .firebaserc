@@ -1,0 +1,17 @@
+{
+  "projects": {
+    "default": "dagonutri"
+  },
+  "targets": {
+    "dagonutri": {
+      "hosting": {
+        "main": [
+          "nutrijoaopapili-237d5"
+        ],
+        "legacy": [
+          "dagonutri"
+        ]
+      }
+    }
+  }
+}

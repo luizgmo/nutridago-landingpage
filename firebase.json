@@ -5,6 +5,8 @@
       "ignore": [
         "firebase.json",
         "**/.*",
+        "firebase-legacy/**",
+        "**/.*/**",
         "**/node_modules/**",
         "README.md",
         "AGENTS.md",

@@ -13,6 +13,6 @@ jobs:
       - name: Deploy to Firebase
         uses: w9jds/firebase-action@master
         with:
-          args: deploy --only hosting:main --project dagonutri
+          args: deploy --only hosting:main,hosting:legacy --project dagonutri
         env:
           FIREBASE_TOKEN: ${{ secrets.FIREBASE_TOKEN }}

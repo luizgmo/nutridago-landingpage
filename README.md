@@ -15,13 +15,13 @@ Abra http://127.0.0.1:4173. No Firebase, caminhos inexistentes recebem o `404.ht
 ## Identidade
 
 - **Logo:** "João Papili" em Winky Sans, com "Nutricionista" embaixo. O favicon é um "JP".
-- **Cores:** rio `#1b3a70`, fundo do rio `#17284f`, correnteza `#2b5090`, céu `#9dbfe3`, pêssego `#f4b683`, claro `#edf2f8`.
-- **Fonte:** Winky Sans, hospedada em `fonts/` com a licença.
-- **Movimento:** a abertura é só CSS. Os cartões, a curva e o nome atrás da foto seguem a rolagem em `script.js`. Sem JavaScript, ou com animações desativadas no aparelho, tudo aparece parado.
+- **Cores:** claro `#edf2f8`, fundo do rio `#17284f`, rio `#1b3a70`, correnteza `#2b5090`, céu `#9dbfe3`, pêssego `#f4b683`.
+- **Fonte:** Winky Sans, em peso fino, hospedada em `fonts/` com a licença.
+- **Movimento:** a abertura é só CSS. Os cartões, a curva e a foto seguem a rolagem em `script.js`. Sem JavaScript, ou com animações desativadas no aparelho, tudo aparece parado.
 
 ## Publicação e domínio
 
-Cada push em `main` publica no site `nutrijoaopapili-site` do Firebase (https://nutrijoaopapili-site.web.app), que vai receber o domínio `nutrijoaopapili.com.br`. O endereço antigo, `nutrijoaopapili-237d5`, e o `dagonutri` não são alterados pelo workflow: depois que o domínio funcionar, os dois devem virar redirecionamento 301.
+Cada push em `main` publica no site `nutrijoaopapili-site` do Firebase, que atende em https://nutrijoaopapili.com.br. O `www` e o antigo `dagonutri.web.app` redirecionam para lá.
 
 ## Cliques de WhatsApp
 

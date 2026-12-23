@@ -3,10 +3,10 @@ const heroCta = document.querySelector("#hero-cta");
 const mobileContact = document.querySelector(".mobile-contact");
 if (heroCta && mobileContact && "IntersectionObserver" in window) {
   const observer = new IntersectionObserver(([entry]) => {
-    // Show only after scrolling past the first CTA, never before reaching it.
-    mobileContact.hidden =
-      entry.isIntersecting || entry.boundingClientRect.bottom > 0;
-  });
+    // The observed area extends far below the screen, so the CTA only leaves it
+    // by scrolling past the top. The shortcut never shows before that.
+    mobileContact.hidden = entry.isIntersecting;
+  }, { rootMargin: "0px 0px 100000px 0px" });
   observer.observe(heroCta);
 }
 
@@ -22,7 +22,7 @@ document.querySelectorAll("[data-whatsapp]").forEach((link) => {
   });
 });
 
-// Scroll motion: cards rise into place and the big name drifts behind the photo.
+// Scroll motion: cards rise into place and the photo sinks slowly behind the big name.
 // Without JavaScript, or with reduced motion, everything is simply visible.
 const cards = [...document.querySelectorAll(".card")];
 if (cards.length && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -32,7 +32,6 @@ if (cards.length && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
     const t = clamp(x) - 1;
     return 1 + 2.35 * t ** 3 + 1.35 * t ** 2;
   };
-  const names = [...document.querySelectorAll(".nome")];
   const photo = document.querySelector(".retrato");
   const curve = document.querySelector(".curva path");
   const shown = cards.map(() => 0);
@@ -68,10 +67,8 @@ if (cards.length && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
       if (face) face.style.transform = done ? "" : `translateY(${(1 - easeOut(late)) * 75}%)`;
     });
     const top = Math.min(innerHeight, Math.max(0, y));
-    const drop = photoWidth * 0.055 * (1 - Math.exp(-top / 150));
-    names.forEach((name, i) => {
-      name.style.transform = `translate(${(i ? 1 : -1) * top * photoWidth * 0.00013}px, ${drop}px)`;
-    });
+    // "translate" stays free: the CSS entrance animation owns "transform".
+    photo.style.translate = `0 ${photoWidth * 0.12 * (1 - Math.exp(-top / 300))}px`;
     if (photoWidth && curveTop) {
       curve.style.strokeDasharray = "1 2";
       drawn = Math.max(drawn, clamp((bottom - curveTop - 120) / (innerHeight * 0.5)));

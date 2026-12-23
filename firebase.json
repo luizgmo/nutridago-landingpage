@@ -9,7 +9,9 @@
         "README.md",
         "AGENTS.md",
         "package*.json",
-        "scripts/**"
+        "scripts/**",
+        "docs/**",
+        "images/WhatsApp Image*"
       ],
       "headers": [
         {
